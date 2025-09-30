@@ -1,6 +1,6 @@
 # User Guide for Creating a Training Room
 
-_By Nadezhda_
+_By Nadezhda Filina_
 
 ---
 
