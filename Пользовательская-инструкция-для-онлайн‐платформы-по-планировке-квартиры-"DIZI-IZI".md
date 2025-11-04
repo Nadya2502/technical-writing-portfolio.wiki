@@ -59,6 +59,7 @@
   <img src="https://github.com/user-attachments/assets/5c28f5c7-2921-43e4-9977-59536db1deef" width="600"><br>
   <em>Рис. 2. Создание проекта</em>
 </p>
+
 2. Выберите тип помещения.  
    
 <p align="center">
@@ -87,6 +88,7 @@
   <img src="https://github.com/user-attachments/assets/06396636-aeb1-4bb8-a866-0bc60c40e5b3" width="600"><br>
   <em>Рис. 6. Параметры балконной двери</em>
 </p> 
+
 3. Нажмите кнопку **«Далее»**.
 
 ---
@@ -105,6 +107,7 @@
   <img src="https://github.com/user-attachments/assets/4a2aa69d-0661-47fe-aa60-54003433ce1f" width="600"><br>
   <em>Рис. 8. Превышение количества позиций при ручном выборе мебели</em>
 </p> 
+
 3. Нажмите кнопку **«Посмотреть планировку»**.
 
 ---
