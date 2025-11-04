@@ -126,7 +126,7 @@
 ---
 
 © 2025 Nadezhda  
-![DIZI_IZI_pic11](https://github.com/user-attachments/assets/7e81cf56-e1d7-4d99-96f6-3b46748401e8)
+
 ![DIZI_IZI_pic12](https://github.com/user-attachments/assets/64bea222-ee3a-4da4-916a-eafbbaa2b516)
 ![DIZI_IZI_pic10](https://github.com/user-attachments/assets/89cb3f48-f675-4433-9185-5a058e57bb3d)
 ![DIZI_IZI_pic9](https://github.com/user-attachments/assets/dee717b2-61c9-40e9-a1fe-405c6596b3b7)
