@@ -1,3 +1,5 @@
+
+![DIZI_IZI_pic11](https://github.com/user-attachments/assets/28ccd7db-8bd4-4ed4-9912-091779cd79e7)
 # Пользовательская инструкция для онлайн-платформы по планировке квартиры **DIZI IZI**
 
 **Автор:** Nadezhda
