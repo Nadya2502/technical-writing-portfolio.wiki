@@ -41,7 +41,11 @@
 3. Подтвердите регистрацию, перейдя по ссылке в письме.  
 4. Приступите к работе с платформой.
 
-![Рисунок 1. Начало работы с приложением](https://github.com/user-attachments/assets/bc63b479-993e-4c8d-88cd-050f7451fc70)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bc63b479-993e-4c8d-88cd-050f7451fc70" width="600"><br>
+  <em>Рис. 1. Начало работы с приложением</em>
+</p>
+
 
 ---
 
