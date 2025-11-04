@@ -54,23 +54,39 @@
 ### 4.1. Переход в личный кабинет и создание проекта
 
 1. Нажмите кнопку **«Создать проект»**.  
-   ![Рисунок 2. Создание проекта](https://github.com/user-attachments/assets/5c28f5c7-2921-43e4-9977-59536db1deef)
-
+   
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5c28f5c7-2921-43e4-9977-59536db1deef" width="600"><br>
+  <em>Рис. 2. Создание проекта</em>
+</p>
 2. Выберите тип помещения.  
-   ![Рисунок 3. Выбор типа помещения](https://github.com/user-attachments/assets/3ce6d373-5290-4e6d-a879-5d8f2142102a)
-
+   
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3ce6d373-5290-4e6d-a879-5d8f2142102a" width="600"><br>
+  <em>Рис. 3. Выбор типа помещения</em>
+</p>
 ---
 
 ### 4.2. Процесс создания планировки
 
 1. Выберите размер стен.  
-   ![Рисунок 4. Указание размера стен](https://github.com/user-attachments/assets/2c81d5ff-b135-44bf-8ed8-dac5d7932c50)
-
+   
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2c81d5ff-b135-44bf-8ed8-dac5d7932c50" width="600"><br>
+  <em>Рис. 4. Указание размера стен</em>
+</p>
 2. Выберите расположение дверей, включая балконные.  
    Отметьте, в какую сторону они открываются.  
-   ![Рисунок 5. Выбор размера дверей](https://github.com/user-attachments/assets/15f7dc66-8e20-40e6-bc2d-9c7db7eed126)  
-   ![Рисунок 6. Параметры балконной двери](https://github.com/user-attachments/assets/06396636-aeb1-4bb8-a866-0bc60c40e5b3)
-
+    
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/15f7dc66-8e20-40e6-bc2d-9c7db7eed126" width="600"><br>
+  <em>Рис. 5. Выбор размера дверей</em>
+</p> 
+   
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/06396636-aeb1-4bb8-a866-0bc60c40e5b3" width="600"><br>
+  <em>Рис. 6. Параметры балконной двери</em>
+</p> 
 3. Нажмите кнопку **«Далее»**.
 
 ---
@@ -78,11 +94,17 @@
 ### 4.3. Расстановка мебели
 
 1. Нажмите кнопку **«Автоматический подбор»**, чтобы получить автоматическую расстановку мебели.  
-   ![Рисунок 7. Расстановка мебели](https://github.com/user-attachments/assets/e8d498d5-19cc-481d-be6f-2f48e17e198f)
-
+   
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e8d498d5-19cc-481d-be6f-2f48e17e198f" width="600"><br>
+  <em>Рис. 7. Расстановка мебели</em>
+</p> 
 2. При ручной расстановке выберите предметы мебели самостоятельно.  
-   ![Рисунок 8. Превышение количества позиций при ручном выборе мебели](https://github.com/user-attachments/assets/4a2aa69d-0661-47fe-aa60-54003433ce1f)
-
+   
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4a2aa69d-0661-47fe-aa60-54003433ce1f" width="600"><br>
+  <em>Рис. 8. Превышение количества позиций при ручном выборе мебели</em>
+</p> 
 3. Нажмите кнопку **«Посмотреть планировку»**.
 
 ---
@@ -91,8 +113,10 @@
 
 После нажатия **«Показать планировку»**, расстановка электроточек производится автоматически и отображается в проекте.
 
-![Рисунок 9. Автоматическая расстановка электроточек](https://github.com/user-attachments/assets/dee717b2-61c9-40e9-a1fe-405c6596b3b7)
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dee717b2-61c9-40e9-a1fe-405c6596b3b7" width="600"><br>
+  <em>Рис. 9. Автоматическая расстановка электроточек</em>
+</p>
 ---
 
 ### 4.5. Сохранение проекта
@@ -100,8 +124,10 @@
 1. Нажмите кнопку **«…»**.  
 2. Выберите подходящую опцию.
 
-![Рисунок 10. Сохранение проекта](https://github.com/user-attachments/assets/89cb3f48-f675-4433-9185-5a058e57bb3d)
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/89cb3f48-f675-4433-9185-5a058e57bb3d" width="600"><br>
+  <em>Рис. 10. Сохранение проекта</em>
+</p>
 ---
 
 ## 5. Устранение неполадок
@@ -109,11 +135,17 @@
 ### 5.1. Восстановление пароля
 
 1. Нажмите кнопку **«Забыли пароль?»**  
-   ![Рисунок 11. Восстановление пароля](https://github.com/user-attachments/assets/a7eefd10-a7d3-469e-93f4-811edb955bb7)
-
+   
+ <p align="center">
+  <img src="https://github.com/user-attachments/assets/a7eefd10-a7d3-469e-93f4-811edb955bb7" width="600"><br>
+  <em>Рис. 11. Восстановление пароля</em>
+</p>
 2. Укажите свой e-mail и нажмите кнопку **«Получить код»**.  
-   ![Рисунок 12. Получение кода для восстановления пароля](https://github.com/user-attachments/assets/64bea222-ee3a-4da4-916a-eafbbaa2b516)
-
+  
+ <p align="center">
+  <img src="https://github.com/user-attachments/assets/64bea222-ee3a-4da4-916a-eafbbaa2b516" width="600"><br>
+  <em>Рис. 12. Получение кода для восстановления пароля</em>
+</p>
 3. Введите код из письма.  
 4. Задайте новый пароль.
 
