@@ -78,8 +78,7 @@ The free plan allows up to **three (3) projects**.
   <em>Fig. 4. Setting wall dimensions</em>
 </p>
 
-2. Select door positions, including balcony doors.  
-   Indicate the direction in which each door opens.  
+2. Select door positions, including balcony doors. Indicate the direction in which each door opens.  
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/15f7dc66-8e20-40e6-bc2d-9c7db7eed126" width="600"><br>
