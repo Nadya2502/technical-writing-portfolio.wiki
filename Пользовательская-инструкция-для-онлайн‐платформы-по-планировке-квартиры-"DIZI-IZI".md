@@ -149,6 +149,7 @@
   <img src="https://github.com/user-attachments/assets/a7eefd10-a7d3-469e-93f4-811edb955bb7" width="600"><br>
   <em>Рис. 12. Получение кода для восстановления пароля</em>
 </p>
+
 3. Введите код из письма.  
 4. Задайте новый пароль.
 
