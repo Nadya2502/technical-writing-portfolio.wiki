@@ -1,7 +1,4 @@
 
-![DIZI_IZI_pic11](https://github.com/user-attachments/assets/28ccd7db-8bd4-4ed4-9912-091779cd79e7)
-# Пользовательская инструкция для онлайн-платформы по планировке квартиры **DIZI IZI**
-
 **Автор:** Nadezhda
 
 ---
@@ -44,7 +41,7 @@
 3. Подтвердите регистрацию, перейдя по ссылке в письме.  
 4. Приступите к работе с платформой.
 
-![Рисунок 1. Начало работы с приложением](https://github.com/user-attachments/assets/7e81cf56-e1d7-4d99-96f6-3b46748401e8)
+![Рисунок 1. Начало работы с приложением](https://github.com/user-attachments/assets/bc63b479-993e-4c8d-88cd-050f7451fc70)
 
 ---
 
@@ -53,22 +50,22 @@
 ### 4.1. Переход в личный кабинет и создание проекта
 
 1. Нажмите кнопку **«Создать проект»**.  
-   ![Рисунок 2. Создание проекта](pic2.jpg)
+   ![Рисунок 2. Создание проекта](https://github.com/user-attachments/assets/5c28f5c7-2921-43e4-9977-59536db1deef)
 
 2. Выберите тип помещения.  
-   ![Рисунок 3. Выбор типа помещения](pic3.jpg)
+   ![Рисунок 3. Выбор типа помещения](https://github.com/user-attachments/assets/3ce6d373-5290-4e6d-a879-5d8f2142102a)
 
 ---
 
 ### 4.2. Процесс создания планировки
 
 1. Выберите размер стен.  
-   ![Рисунок 4. Указание размера стен](pic4.jpg)
+   ![Рисунок 4. Указание размера стен](https://github.com/user-attachments/assets/2c81d5ff-b135-44bf-8ed8-dac5d7932c50)
 
 2. Выберите расположение дверей, включая балконные.  
    Отметьте, в какую сторону они открываются.  
-   ![Рисунок 5. Выбор размера дверей](pic5.jpg)  
-   ![Рисунок 6. Параметры балконной двери](pic6.jpg)
+   ![Рисунок 5. Выбор размера дверей](https://github.com/user-attachments/assets/15f7dc66-8e20-40e6-bc2d-9c7db7eed126)  
+   ![Рисунок 6. Параметры балконной двери](https://github.com/user-attachments/assets/06396636-aeb1-4bb8-a866-0bc60c40e5b3)
 
 3. Нажмите кнопку **«Далее»**.
 
@@ -77,10 +74,10 @@
 ### 4.3. Расстановка мебели
 
 1. Нажмите кнопку **«Автоматический подбор»**, чтобы получить автоматическую расстановку мебели.  
-   ![Рисунок 7. Расстановка мебели](pic7.jpg)
+   ![Рисунок 7. Расстановка мебели](https://github.com/user-attachments/assets/e8d498d5-19cc-481d-be6f-2f48e17e198f)
 
 2. При ручной расстановке выберите предметы мебели самостоятельно.  
-   ![Рисунок 8. Превышение количества позиций при ручном выборе мебели](pic8.jpg)
+   ![Рисунок 8. Превышение количества позиций при ручном выборе мебели](https://github.com/user-attachments/assets/4a2aa69d-0661-47fe-aa60-54003433ce1f)
 
 3. Нажмите кнопку **«Посмотреть планировку»**.
 
@@ -90,7 +87,7 @@
 
 После нажатия **«Показать планировку»**, расстановка электроточек производится автоматически и отображается в проекте.
 
-![Рисунок 9. Автоматическая расстановка электроточек](pic9.jpg)
+![Рисунок 9. Автоматическая расстановка электроточек](https://github.com/user-attachments/assets/dee717b2-61c9-40e9-a1fe-405c6596b3b7)
 
 ---
 
@@ -99,7 +96,7 @@
 1. Нажмите кнопку **«…»**.  
 2. Выберите подходящую опцию.
 
-![Рисунок 10. Сохранение проекта](pic10.jpg)
+![Рисунок 10. Сохранение проекта](https://github.com/user-attachments/assets/89cb3f48-f675-4433-9185-5a058e57bb3d)
 
 ---
 
@@ -108,10 +105,10 @@
 ### 5.1. Восстановление пароля
 
 1. Нажмите кнопку **«Забыли пароль?»**  
-   ![Рисунок 11. Восстановление пароля](pic11.jpg)
+   ![Рисунок 11. Восстановление пароля](https://github.com/user-attachments/assets/a7eefd10-a7d3-469e-93f4-811edb955bb7)
 
 2. Укажите свой e-mail и нажмите кнопку **«Получить код»**.  
-   ![Рисунок 12. Получение кода для восстановления пароля](pic12.jpg)
+   ![Рисунок 12. Получение кода для восстановления пароля](https://github.com/user-attachments/assets/64bea222-ee3a-4da4-916a-eafbbaa2b516)
 
 3. Введите код из письма.  
 4. Задайте новый пароль.
@@ -129,16 +126,4 @@
 
 © 2025 Nadezhda  
 
-![DIZI_IZI_pic12](https://github.com/user-attachments/assets/64bea222-ee3a-4da4-916a-eafbbaa2b516)
-![DIZI_IZI_pic10](https://github.com/user-attachments/assets/89cb3f48-f675-4433-9185-5a058e57bb3d)
-![DIZI_IZI_pic9](https://github.com/user-attachments/assets/dee717b2-61c9-40e9-a1fe-405c6596b3b7)
-![DIZI_IZI_pic8](https://github.com/user-attachments/assets/4a2aa69d-0661-47fe-aa60-54003433ce1f)
-![DIZI_IZI_pic7](https://github.com/user-attachments/assets/e8d498d5-19cc-481d-be6f-2f48e17e198f)
-![DIZI_IZI_pic6](https://github.com/user-attachments/assets/06396636-aeb1-4bb8-a866-0bc60c40e5b3)
-![DIZI_IZI_pic5](https://github.com/user-attachments/assets/15f7dc66-8e20-40e6-bc2d-9c7db7eed126)
-![DIZI_IZI_pic4](https://github.com/user-attachments/assets/2c81d5ff-b135-44bf-8ed8-dac5d7932c50)
-![DIZI_IZI_pic3](https://github.com/user-attachments/assets/3ce6d373-5290-4e6d-a879-5d8f2142102a)
-![DIZI_IZI_pic2](https://github.com/user-attachments/assets/5c28f5c7-2921-43e4-9977-59536db1deef)
-![DIZI_IZI_pic1](https://github.com/user-attachments/assets/bc63b479-993e-4c8d-88cd-050f7451fc70)
-DIZI IZI Platform
 
